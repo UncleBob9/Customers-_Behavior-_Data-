@@ -154,9 +154,9 @@ Interactive visualizations with:
 
 ## 📞 Contact
 For questions or additional analysis:
-- **Email:** your.email@example.com
-- **LinkedIn:** linkedin.com/in/yourprofile
-- **Portfolio:** yourportfolio.com
+- **Email:** adarshyadav99772@gmail.com
+- **LinkedIn:** www.linkedin.com/in/adarsh-yadav-bb2163246
+- **Portfolio:** 
 
 ## 📄 License
 This project is created for educational and portfolio purposes.
